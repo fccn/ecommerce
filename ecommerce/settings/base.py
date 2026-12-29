@@ -642,6 +642,12 @@ DEFAULT_SITE_THEME = None
 
 THEME_CACHE_TIMEOUT = 30 * 60
 
+# NAU: Google Tag Manager container loaded by the NAU theme (nau-themes) on every page that extends edx/base.html.
+# Empty by default, so a deployment without these settings renders the pages without Google Tag Manager.
+NAU_GOOGLE_TAG_MANAGER_ID = ''
+# Extra query string of the container URL, for a Google Tag Manager environment, e.g. '&gtm_auth=...&gtm_preview=...'
+NAU_GOOGLE_TAG_MANAGER_ENVIRONMENT = ''
+
 # End Theme settings
 
 
